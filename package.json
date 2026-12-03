@@ -27,23 +27,23 @@
     "test:cov": "pnpm --filter @hookline/server test:cov"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@axe-core/playwright": "4.14.1",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "10.0.1",
     "@hookline/config": "workspace:*",
-    "@playwright/test": "1.56.0",
-    "eslint": "10.13.0",
-    "eslint-config-prettier": "10.1.8",
+    "@playwright/test": "1.65.1",
+    "eslint": "10.16.0",
+    "eslint-config-prettier": "10.1.9",
     "husky": "9.1.7",
-    "lint-staged": "17.6.0",
-    "prettier": "3.9.10",
+    "lint-staged": "17.6.3",
+    "prettier": "3.10.1",
     "tsx": "4.23.15",
-    "turbo": "2.11.10",
+    "turbo": "2.11.13",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.72.0",
+    "typescript-eslint": "8.74.0",
     "vitest": "4.1.12",
-    "ws": "8.22.0"
+    "ws": "8.23.1"
   },
   "lint-staged": {
     "*.{ts,tsx,mts,mjs,js,cjs}": [
